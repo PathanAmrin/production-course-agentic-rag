@@ -17,10 +17,6 @@ A comprehensive Jupyter notebook that guides students through:
    - Understanding how Docker containers communicate
    - Data persistence and volume management concepts
 
-<p align="center">
-  <img src="../../static/week1_infra_setup.png" alt="Week 1 Infrastructure Setup" width="700">
-</p>
-
 **Architecture Overview:**
 - **FastAPI** (Port 8000): REST API with async support and automatic documentation
 - **PostgreSQL 16** (Port 5432): Primary database for paper metadata and content storage
@@ -98,7 +94,6 @@ This material is designed for:
 
 ## 📖 Additional Resources
 
-**Week 1 Blog Post:** [The Infrastructure That Powers RAG Systems](https://jamwithai.substack.com/p/the-infrastructure-that-powers-rag)
 - Deep dive into each infrastructure component
 - Production deployment considerations
 - Architecture decision explanations
@@ -110,7 +105,7 @@ If you encounter issues:
 2. Review the common problems and solutions
 3. Ensure all prerequisites are properly installed
 4. Follow the step-by-step verification procedures
-5. Ask in Jam With AI substack chat channel
+5. Ask in Techtalks02 substack chat channel
 
 ## Next Steps
 
