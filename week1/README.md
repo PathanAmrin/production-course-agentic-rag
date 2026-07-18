@@ -112,5 +112,4 @@ If you encounter issues:
 After completing Week 1, you will be ready to:
 - Understand how each service contributes to the overall system
 - Modify and extend the infrastructure as needed
-- Proceed to Week 2: arXiv Integration and PDF Processing
 - Build confidence in working with professional development environments
